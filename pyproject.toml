@@ -1,12 +1,12 @@
 [project]
-name = "gmail-mcp-server"
+name = "iflow-mcp_gmail-mcp-server"
 version = "0.1.0"
 description = "MCP server for Gmail integration"
 authors = [
     {name = "AJ Brown", email = "aj@example.com"},
 ]
 dependencies = [
-    "mcp @ file:///Users/ajbrown/Desktop/claude/python-sdk",
+    "mcp>=1.0.0",
     "google-auth-oauthlib>=1.0.0",
     "google-auth-httplib2>=0.1.0",
     "google-api-python-client>=2.0.0",
@@ -24,3 +24,6 @@ gmail-mcp-server = "gmail_mcp_server.server:main"
 
 [tool.hatch.metadata]
 allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gmail_mcp_server"]
